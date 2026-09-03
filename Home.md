@@ -3,7 +3,7 @@
 La documentación vive en el repositorio (va con el código).
 
 ## Empezar aquí
-- [Índice general](../blob/main/documentation/README.md) — o usa la URL completa del repo
+- [Índice general](../blob/main/documentation/README.md)
 - [Glosario](../blob/main/documentation/glosario.md)
 - [Macro de entrada](../blob/main/documentation/merged/README.md)
 - [Macro de salida](../blob/main/documentation/tms_fg14/README.md)
